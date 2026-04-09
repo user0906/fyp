@@ -1,0 +1,8 @@
+Scroll: 30
+Mouse: 25
+key1: s
+key2: d
+key3: f
+key4: j
+key5: k
+key6: l
